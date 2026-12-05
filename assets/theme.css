@@ -48,7 +48,6 @@ header nav li a { display: block; color: rgb(255, 255, 255); line-height: 6.4rem
 .social .linkedin a { background-position: -96px -186px; }
 .social .email a { background-position: -130px -186px; }
 .social .instagram a { background-position: -163px -186px; }
-.content { margin-top: 62px; }
 .row { max-width: 68rem; margin: 0px auto; }
 .home .row:not(.copy-width), #header .row:not(.copy-width), #footer .row:not(.copy-width), #bar-chart .row:not(.copy-width), .portfolio-main #content-detail .row:not(.copy-width), .portfolio #content-detail .row:not(.copy-width) { max-width: 1040px; }
 footer { background: rgb(245, 245, 245); height: 50px; padding: 40px 5% 0px; color: rgb(117, 117, 117); font-size: 1.6rem; text-align: center; position: relative; box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 4px 0px inset; }
@@ -474,7 +473,6 @@ a:active.button, button:active, .submit:active, .email-octopus-form .emailoctopu
   footer nav ul { list-style: none; }
   footer nav li { display: inline-block; }
   footer nav li a { margin-right: 20px; }
-  .content { margin-top: 92px; }
   h1, .h1 { font-size: 10.2rem; }
   .portfolio h1, .blog h1, .portfolio .h1, .blog .h1 { font-size: 5.6rem; }
   span.text-wide { display: inline; }

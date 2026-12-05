@@ -4,38 +4,6 @@ jQuery(function ($) {
   const desktop = matchMedia('(min-width: 1140px) and (hover: hover) and (pointer: fine)');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const face = document.getElementById('face');
-  const menu = $('.icon-nav');
-  const nav = $('#primary-nav');
-
-  function setMenu(open) {
-    menu.toggleClass('active', open).attr('aria-expanded', String(open));
-    nav.stop(true, true).slideToggle(reducedMotion.matches ? 0 : 180);
-  }
-
-  menu.on('click', function () {
-    setMenu(menu.attr('aria-expanded') !== 'true');
-  });
-
-  $(document).on('keydown', function (event) {
-    if (event.key === 'Escape' && menu.attr('aria-expanded') === 'true') {
-      setMenu(false);
-      menu.trigger('focus');
-    }
-  });
-
-  window.addEventListener('resize', function () {
-    if (!menu.is(':visible')) {
-      nav.stop(true, true).css('display', '');
-      menu.removeClass('active').attr('aria-expanded', 'false');
-    }
-  });
-
-  $('a').filter(function () {
-    return this.hash === '#top' && this.pathname === location.pathname;
-  }).on('click', function (event) {
-    event.preventDefault();
-    window.scrollTo({ top: 0, behavior: reducedMotion.matches ? 'instant' : 'smooth' });
-  });
 
   $(document).on('click', '[data-original-contact]', function () {
     location.href = this.dataset.originalContact;
