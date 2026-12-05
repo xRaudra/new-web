@@ -35,12 +35,9 @@ header { background: rgb(17, 17, 17); height: 62px; padding: 0px 5%; width: 90%;
 header nav { display: none; background: rgb(34, 34, 34); position: absolute; top: 62px; right: 0px; z-index: 1000; width: 100%; font-size: 2.4rem; text-align: center; }
 header nav li { height: 6.4rem; list-style: none; display: block; border-top: 1px solid rgb(33, 33, 33); border-bottom: 1px solid rgb(54, 54, 54); }
 header nav li a { display: block; color: rgb(255, 255, 255); line-height: 6.4rem; text-decoration: none; text-transform: lowercase; }
-.logo { height: 62px; width: 40px; background: url("/assets/sprite-mobile.png") 0px -63px no-repeat; display: block; text-indent: -9999px; float: left; }
 .logo:hover { opacity: 0.5; }
-.icon-nav { width: 27px; height: 62px; float: right; background: url("/assets/sprite-mobile.png") -42px -63px no-repeat; display: block; text-indent: -9999px; }
 .icon-nav.active { opacity: 0.5; }
 .social li { display: inline-block; border: 0px; margin-top: 1.6rem; margin-left: 2.4rem; height: 3.2rem; }
-.social li a { width: 3.2rem; height: 3.2rem; display: inline-block; background: url("/assets/sprite.png") 0px 0px no-repeat; text-indent: -9999px; cursor: pointer; padding: 0px; }
 .social li a:hover { opacity: 0.5; }
 .social .facebook a { background-position: 0px -186px; }
 .social .twitter a { background-position: -32px -186px; }
@@ -54,7 +51,6 @@ footer { background: rgb(245, 245, 245); height: 50px; padding: 40px 5% 0px; col
 footer nav { display: none; }
 footer .left { float: none !important; }
 footer .gradient-white { position: absolute; width: 100%; height: 50px; top: -50px; left: 0px; background-color: rgba(255, 255, 255, 0); background-image: linear-gradient(rgba(255, 255, 255, 0), rgb(255, 255, 255)); }
-footer a.top { background: url("/assets/sprite.png") 0px -217px transparent; width: 118px; height: 90px; display: block; position: absolute; left: 50%; margin-left: -59px; bottom: -40px; text-indent: -9999px; }
 footer a:hover.top { bottom: -35px; }
 footer a { color: rgb(117, 117, 117); text-decoration: none; }
 footer a:hover { color: rgb(51, 51, 51); }
@@ -87,7 +83,6 @@ ul.ul.disc-none, ol.ol.disc-none { list-style-type: none; padding-left: 0px !imp
 .text-light { color: rgb(117, 117, 117); }
 .line { width: 100%; height: 1px; background: rgb(221, 221, 221); border-bottom: 1px solid rgb(255, 255, 255); clear: both; margin-bottom: 4.8rem; }
 @font-face { font-family: "proxima nova bold"; src: url("/assets/proximanova-bold-webfont.woff") format("woff"), url("/assets/proximanova-bold-webfont.woff") format("truetype"); font-weight: normal; font-style: normal; font-display: swap; }
-@font-face { font-family: "proxima nova semibold"; src: url("/assets/proximanova-semibold-webfont.woff2") format("woff2"), url("/assets/proximanova-semibold-webfont.woff2") format("woff"); font-weight: normal; font-style: normal; font-display: swap; }
 @font-face { font-family: "proxima nova light"; src: url("/assets/proximanova-light-webfont.woff") format("woff"), url("/assets/proximanova-light-webfont.woff") format("truetype"); font-weight: normal; font-style: normal; font-display: swap; }
 section.light, section.main { overflow: hidden; border-top: 1px solid rgb(255, 255, 255); padding: 6.4rem 3.2rem; }
 .about section.light:last-child, .about section.main:last-child, .featured section.light:last-child, .featured section.main:last-child { padding-bottom: 12.8rem; }
@@ -116,7 +111,6 @@ hr { border-right-width: medium; border-left-width: medium; border-right-style: 
 .avatar-stack .avatar img { border-radius: 50%; background-clip: padding-box; border: 1px solid rgb(221, 221, 221); margin: 0px; box-sizing: border-box; position: static; }
 .avatar-stack .avatar:first-of-type { margin: 0px; }
 .author-profile { margin-bottom: 4rem; }
-.author-profile .avatar { background: url("/assets/sprite.png") 0px -802px no-repeat; }
 .author-profile .author-description { display: inline-block; color: rgb(117, 117, 117); font-size: 1.6rem; padding-left: 0.8rem; padding-bottom: 0.8rem; }
 .author-profile .author-description .name { display: block; padding-bottom: 0.4rem; color: rgb(51, 51, 51); font-size: 1.8rem; }
 .portfolio .content-detail .row.alt [class^="col-"] { float: right; margin: 0px 0px 0px 3.84615%; }
@@ -183,7 +177,6 @@ hr { border-right-width: medium; border-left-width: medium; border-right-style: 
 .snaps a:hover { box-shadow: rgba(0, 0, 0, 0.2) 0px 4px 8px 0px; }
 .social-disc { list-style-type: none; padding-top: 3.2rem; }
 .social-disc li { height: 5rem; margin-bottom: 3.2rem; display: inline-block; width: 100%; }
-.social-disc li a { padding-left: 6.6rem; line-height: 5rem; display: block; height: 5rem; background: url("/assets/sprite.png") no-repeat; text-decoration: none; font-family: "proxima nova semibold", "Helvetica Neue", Helvetica, Arial, sans-serif; }
 .social-disc li a.facebook { background-position: 0px -547px; color: rgb(67, 96, 156); }
 .social-disc li a.twitter { background-position: 0px -598px; color: rgb(24, 154, 205); }
 .social-disc li a.dribbble { background-position: 0px -649px; color: rgb(235, 82, 141); }
@@ -195,7 +188,6 @@ hr { border-right-width: medium; border-left-width: medium; border-right-style: 
 }
 .favicons { padding: 1.6rem 0px 0px; }
 .favicons li { list-style-type: none; display: inline-block; margin: 0px 1% 1% 0px; width: 100%; }
-.favicons li a { padding-left: 2.6rem; height: 1.6rem; line-height: 1.6rem; font-size: 1.4rem; display: block; overflow: hidden; background: url("https://www.adhamdannaway.com/wp-content/themes/dannaway/images/sprite-favicons.png") no-repeat; }
 .favicons li .line-25 { background-position: 0px 0px; }
 .favicons li .abduzeedo { background-position: 0px -16px; }
 .favicons li .awwwards { background-position: 0px -32px; }
@@ -312,7 +304,6 @@ hr { border-right-width: medium; border-left-width: medium; border-right-style: 
 }
 @media only screen and (min-width: 1140px) {
   .thumbs .description { padding: 1.6rem 4rem 1.6rem 1.6rem; }
-  .thumbs .arrow-r { width: 32px; height: 32px; background: url("/assets/sprite.png") -63px -107px no-repeat; display: block; position: absolute; top: 2.4rem; right: 10px; }
 }
 a.button, button, .submit, .email-octopus-form .emailoctopus-form .btn { font-family: "proxima nova semibold", "Helvetica Neue", Helvetica, Arial, sans-serif; color: rgb(255, 255, 255); background-color: rgb(51, 51, 51); font-size: 1.8rem; border: 1px solid rgb(51, 51, 51); vertical-align: middle; height: 4.8rem; display: block; width: 100%; text-align: center; line-height: 4.8rem; text-decoration: none; cursor: pointer; border-radius: 8px; background-clip: padding-box; appearance: none; }
 a.button.secondary, button.secondary, .submit.secondary, .email-octopus-form .emailoctopus-form .btn.secondary { color: rgb(51, 51, 51); background-color: rgb(255, 255, 255); }
@@ -328,8 +319,6 @@ a:active.button, button:active, .submit:active, .email-octopus-form .emailoctopu
 .next, .prev { display: none; }
 #jpreOverlay, #qLoverlay { background-color: rgb(255, 255, 255); width: 100%; height: 100%; position: fixed; top: 0px; left: 0px; z-index: 11; }
 #jpreSlide { font-size: 2.2rem; font-weight: bold; color: rgb(255, 255, 255); text-align: center; width: 100%; }
-#jpreLoader, #qLloader { width: 100px; height: 100px; background: url("https://www.adhamdannaway.com/wp-content/themes/dannaway/images/loader.png") 0px 100% no-repeat; position: fixed; top: 43%; left: 50%; margin-left: -50px; display: none; }
-#jpreBar, #qLbar { width: 100px; height: 0%; position: absolute; bottom: 0px; background: url("https://www.adhamdannaway.com/wp-content/themes/dannaway/images/loader.png") -100px 100% no-repeat; }
 #jprePercentage, #qLpercentage { color: rgb(117, 117, 117); text-align: center; position: absolute; height: 30px; width: 100px; bottom: -30px; }
 .js #content, .js #content-detail, .js #coder-img, .js #designer-img, .js #coder, .js #designer, .js #coder-bg, .js #designer-bg, .js #img-main, .js #text-main, .js #snaps, .js #snaps-1, .js #snaps-2, .js #snaps-3, .js #snaps-4, .js #snaps-5, .js #snaps-6, .js #img-0, .js #img-1, .js #img-2, .js #img-3, .js #img-4, .js #img-5, .js #icons, .js #aqua, .js #pink, .js #yellow, .js #brown, .js #red, .js #footer, .js #face-img, .js .portfolio-main .thumbs li, .js .thumbs .arrow-r, .js #navi { opacity: 0; }
 .js #header { top: -92px; opacity: 0; }
@@ -387,7 +376,6 @@ a:active.button, button:active, .submit:active, .email-octopus-form .emailoctopu
   .face .coder, .face .designer { width: 520px; height: 600px; top: 0px; position: absolute; }
   .face .coder h1, .face .designer h1 { font-size: 8.2rem; }
   .face .coder .description, .face .designer .description { position: absolute; top: 180px; width: 290px; }
-  .face .coder .arrow, .face .designer .arrow { width: 85px; height: 140px; background: url("/assets/sprite.png") no-repeat; display: block; position: absolute; top: 20px; }
   .face .coder { text-align: left; right: 0px; }
   .face .coder .description { right: 0px; }
   .face .coder .arrow { right: 0px; background-position: 0px -751px; }
@@ -460,7 +448,6 @@ a:active.button, button:active, .submit:active, .email-octopus-form .emailoctopu
   .line { margin-bottom: 9.6rem; }
   .pad { padding: 4.8rem 0px 0px; }
   header { background: rgb(17, 17, 17); height: 92px; }
-  .logo { height: 92px; width: 62px; background: url("/assets/sprite.png") 0px -93px no-repeat; }
   header nav { float: right; display: block; font-size: 1.6rem; position: static; background: transparent; width: auto; }
   header nav li { display: inline-block; float: left; position: relative; height: 92px; border: 0px; }
   header nav li a { display: block; color: rgb(255, 255, 255); line-height: 92px; padding: 0px 1em; text-decoration: none; }
@@ -486,7 +473,6 @@ a:active.button, button:active, .submit:active, .email-octopus-form .emailoctopu
   .favicons li:nth-child(3n) { margin-right: 0px; }
   .favicons li:nth-child(2n) { margin-right: 1%; }
   #bar-chart { display: block; }
-  .bar-chart { list-style: none; height: 450px; position: relative; background: url("/assets/axis.png") repeat-x; padding: 0px; margin: 0px; }
   .bar-chart li { display: inline-block; width: 16%; height: 100%; background-color: rgb(204, 204, 204); text-align: center; color: rgb(255, 255, 255); position: relative; font-family: "proxima nova semibold", "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 1.8rem; margin: 0px 1.8% 0px 0px; border: 1px solid rgb(187, 187, 187); vertical-align: bottom; box-shadow: rgba(255, 255, 255, 0.6) 0px 1px 0px 0px inset; }
   .bar-chart li:nth-child(6n) { margin-right: 0px; }
   .bar-chart .percent { opacity: 0.8; position: absolute; bottom: 50px; font-size: 4.5rem; width: 100%; line-height: 1em; }
@@ -577,10 +563,8 @@ a:active.button, button:active, .submit:active, .email-octopus-form .emailoctopu
 }
 @media only screen and (min-width: 1140px) {
   .logo { margin-left: 0px; }
-  .next, .prev { width: 59px; height: 118px; display: block; background: url("/assets/sprite.png") no-repeat; position: fixed; top: 45%; text-indent: -9999px; }
   .next { right: 0px; background-position: -60px -309px; }
   .prev { left: 0px; background-position: 0px -309px; }
-  .next a, .prev a { position: absolute; display: block; background: url("/assets/sprite.png") no-repeat; width: 59px; height: 118px; z-index: 10; opacity: 0; }
   .next a { background-position: -60px -428px; }
   .prev a { background-position: 0px -428px; }
   .favicons li { width: 18%; }
@@ -588,13 +572,8 @@ a:active.button, button:active, .submit:active, .email-octopus-form .emailoctopu
   .favicons li:nth-child(4n) { margin-right: 1%; }
 }
 @media only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min--moz-device-pixel-ratio: 1.5), only screen and (min-device-pixel-ratio: 1.5) {
-  #jpreLoader, #qLloader { background: url("https://www.adhamdannaway.com/wp-content/themes/dannaway/images/loader@2x.png") 0px 100% / 200px 100px no-repeat; }
-  #jpreBar, #qLbar { background: url("https://www.adhamdannaway.com/wp-content/themes/dannaway/images/loader@2x.png") -100px 100% / 200px 100px no-repeat; }
-  .logo, .icon-nav, .social li a { background-image: url("/assets/sprite-mobile@2x.png"); background-size: 200px 500px; }
-  .social-disc li a, footer a.top, .thumbs .arrow-r, .next, .prev, .next a, .prev a, .blog .author-profile .avatar { background-image: url("/assets/sprite@2x.png"); background-size: 200px 1200px; }
 }
 @media only screen and (min-width: 830px) and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-width: 830px) and (min--moz-device-pixel-ratio: 1.5), only screen and (min-width: 830px) and (min-device-pixel-ratio: 1.5) {
-  .logo, .social li a, .blog .author-profile .avatar { background-image: url("/assets/sprite@2x.png"); background-size: 200px 1200px; }
 }
 .wpcf7 .screen-reader-response { position: absolute; overflow: hidden; clip: rect(1px, 1px, 1px, 1px); clip-path: inset(50%); height: 1px; width: 1px; margin: -1px; padding: 0px; border: 0px; overflow-wrap: normal !important; word-break: normal !important; }
 .wpcf7 .hidden-fields-container { display: none; }
