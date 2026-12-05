@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="/assets/theme.css"><title>Segment builder design case study</title><script defer src="/assets/jquery.min.js"></script><script defer src="/assets/interactions.js"></script></head><body class="clearfix">
+
+
+
+
+
+	<header id="header">
+
+		<div class="row">
+
+			<div class="col-12">
+
+				<a id="logo" class="logo" href="/">Adham Dannaway</a>
+				<button class="icon-nav" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav">navigation</button>
+				
+				<nav id="primary-nav">
+
+					<ul id="nav" class="portfolio">
+						<li class="page_item page-item-2"><a href="/about">about</a></li>
+<li class="page_item page-item-1552"><a href="/learn-ui-design">learn</a></li>
+<li class="page_item page-item-7"><a href="/portfolio">portfolio</a></li>
+<li class="page_item page-item-9 current_page_parent"><a href="/blog">blog</a></li>
+<li class="page_item page-item-11"><a href="/contact">contact</a></li>
+ 
+
+						<li>
+							<ul class="social">
+								<li class="twitter"><a href="https://www.twitter.com/AdhamDannaway" title="Follow me on Twitter" target="_blank">twitter</a></li>
+								<li class="linkedin"><a href="https://au.linkedin.com/in/adhamdannaway" title="Connect with me on Linkedin" target="_blank">linkedin</a></li>
+								<li class="facebook"><a href="https://www.facebook.com/ilikeadham" title="Like me on Facebook" target="_blank">facebook</a></li>
+								<li class="instagram"><a href="https://www.instagram.com/adham.dannaway" title="Follow me on Instagram" target="_blank">instagram</a></li>
+								</ul>
+						</li>
+
+					</ul>
+
+				</nav>
+
+			</div>
+
+		</div>
+
+	</header>  
+  
+	<div class="content portfolio clearfix">
+
+		
+			<section class="main nopad-b">
+<div class="row">
+<div id="text-main" class="col-5 text-main">
+<h1>Segment builder design</h1>
+<p class="author">Campaign Monitor <span class="date">February 2014</span></p>
+<p>The segment builder provides a simple yet powerful way for email marketers to send targeted campaigns to specific groups of people who match certain rules and criteria.</p>
+</div>
+<div id="img-main" class="col-7 align-c"><img decoding="async" class="major preload" src="/wp-content/themes/dannaway/images/portfolio/campaign-monitor-3/main.jpg" alt="subscriber notification email"></div>
+</div>
+</section>
+<div id="content-detail" class="content-detail">
+<section class="dark">
+<div class="row">
+<div class="col-12 align-c"><img decoding="async" class="shadow preload" src="/wp-content/themes/dannaway/images/portfolio/campaign-monitor-3/segments-user-interface.jpg" alt="segments user interface"></div>
+</div>
+<div class="row">
+<div class="col-12">
+<div class="text-center nomargin">
+<h2>The problem</h2>
+<p class="nomargin">Email marketers were limited by the functionality of the current segment builder tool. They wanted to be able to send more meaningful and targeted emails to specific groups of people, rather than sending generic emails to their entire subscriber list. The new segment builder tool needed to empower email marketers to segment their subscribers based on rules that they could define. That would allow them to send more targeted email campaigns which would decrease costs and increase conversions.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="light">
+<div class="row">
+<div class="col-12 align-c"><img decoding="async" src="/wp-content/themes/dannaway/images/portfolio/campaign-monitor-3/segments-structure.jpg" alt="segments information architecture">
+</div>
+</div>
+<div class="row">
+<div class="col-12">
+<div class="text-center">
+<h2>Research and discovery</h2>
+<p>Over the years we’ve been collecting feedback from customers regarding how they’d like to be able to organise their subscribers into segments. We sorted through customer feedback to figure out the requirements for the new segment builder. There were a lot of different feature requests and it would take forever to get them all built, so we listed out the main features, prioritised them and concentrated on the ones that would make the most impact.</p>
+<p>During this requirements-gathering phase we also looked at competitor products and realised that our differentiator would be to concentrate on simplicity of use, cutting back on unnecessary features and complexity.</p>
+<p>The key ingredient to creating segments is defining the rules that govern them. If we wanted to create a segment of people who work as designers and developers in Sydney, we would need a way to define a set of rules that captured those people. After much deliberation we decided that “OR” and “AND” logical operators would give us the complexity we needed to create such rules (above). Each rule could be based on the name, email address, date subscribed, location or custom field of the person.</p>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col-6 align-c"><img decoding="async" class="shadow margin-small" src="/wp-content/themes/dannaway/images/portfolio/campaign-monitor-3/segment-builder-sketch.jpg" alt="segment rule builder wireframe sketch"></div>
+<div class="col-6 align-c"><img decoding="async" class="shadow last" src="/wp-content/themes/dannaway/images/portfolio/campaign-monitor-3/segment-builder-ui-sketch.jpg" alt="segment builder page sketch">
+</div>
+</div>
+<div class="row">
+<div class="col-12">
+<div class="text-center">
+<h2>Wireframes and sketches</h2>
+<p>Once we had planned out what we were going to build, the development team was able to start rebuilding the back-end for speed and stability. I started on the interface design in parallel with them to save time, and quickly sketched out some ideas on how this page would function. My focus was on creating maximal power with minimal UI. The page (above right) would basically consist of a rule builder at the top followed by a results table of the people in the segment.</p>
+<p>After exploring a bunch of ideas for the rule builder (above left), I ended up stripping it back to a simple list of rules. Rules connected by an “OR” operator were grouped together and these “OR” groups could be connected with an “AND” operator. I tried to structure rules so that they maintained a simple sentence structure, avoiding the use of cryptic “robot talk”.</p>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col-12 align-c"><img decoding="async" src="/wp-content/themes/dannaway/images/portfolio/campaign-monitor-3/rule-visual-design.jpg" alt="visual design of rule builder">
+</div>
+</div>
+<div class="row">
+<div class="col-12">
+<div class="text-center">
+<h2>Visual design</h2>
+<p>The visuals were pretty simple as most of the hard work had been done to create the wireframes. I designed a few new elements and reused existing form and table styles to create the segment builder page. Each rule was displayed on a single line and “OR” rules were grouped inside simple grey boxes as seen above.</p>
+<p>Light blue buttons were used to help them stand out on the page, and select boxes were styled using the <a href="http://uniformjs.com/" target="_blank" rel="noopener">Uniform.js</a> library. Avatar images were added to the results table of subscribers to give users a better idea of the people behind the email addresses. Once the front-end styles were applied, we tested out the feature on some staff that weren’t part of the project to pick up any major usability issues.</p>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col-12 align-c"><img decoding="async" class="shadow" src="/wp-content/themes/dannaway/images/portfolio/campaign-monitor-3/geo-location-user-interface.jpg" alt="geo location user interface"></div>
+</div>
+<div class="row">
+<div class="col-12">
+<div class="text-center">
+<h2>Targeting people in a certain location</h2>
+<p>Designing the <a href="https://www.campaignmonitor.com/blog/post/4193/introducing-geolocation-segments" target="_blank" rel="noopener">location rules</a> was especially challenging as we wanted users to be able to target people in or near a certain geographical region. We thought that the most intuitive way to achieve this was to use an auto-suggest search box paired with a Google map as shown above. As the user types their location, regions are suggested as a drop-down list. Once a region is selected, it’s plotted on a map and a range can also be defined using a drag handle on the map.</p>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col-12 align-c"><img decoding="async" class="shadow" src="/wp-content/themes/dannaway/images/portfolio/campaign-monitor-3/exclude-subscribers-user-interface.jpg" alt="Exclude subscribers user interface"></div>
+</div>
+<div class="row">
+<div class="col-12">
+<div class="text-center nomargin">
+<h2>Excluding subscribers from campaigns</h2>
+<p>Since the segment builder rules don’t contain a “NOT” operator, we thought it would make more sense to allow users to exclude certain lists or segments from their email campaigns instead. I redesigned the recipients list to make it cleaner and more intuitive. I also added the ability for users to exclude certain lists from their campaigns via a small button as seen in the screenshot above. This small change paired with the new segment builder empowers users to send much more targeted email campaigns.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="dark">
+	
+
+			<div id="next" class="sprite next"><a href="/portfolio/growth-giant" rel="prev">Growth Giant website</a></div>			<div id="prev" class="sprite prev"><a href="/portfolio/quest-research" rel="next">Quest Research redesign</a></div>
+								
+		
+			<div class="row">
+				<div class="col-12">
+
+					<div class="header-center"><h3>More from my portfolio</h3></div>
+					<ul id="thumbs" class="thumbs clearfix">
+
+						<li><a href="/portfolio/growth-giant"><img src="/assets/feature-growth-giant-brand.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="" decoding="async" loading="lazy"><div class="description"><span class="arrow-r"></span><h4>Growth Giant website</h4><p>Side project</p></div></a></li><li><a href="/portfolio/growth-giant-2"><img src="/assets/feature-growth-giant-ui.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="" decoding="async" loading="lazy"><div class="description"><span class="arrow-r"></span><h4>Growth Giant A/B testing tool</h4><p>Side project</p></div></a></li><li><a href="/portfolio/freelancer"><img src="/assets/feature-freelancer.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="" decoding="async" loading="lazy"><div class="description"><span class="arrow-r"></span><h4>Freelancer.com brand &amp; UX design</h4><p>Brand &amp; UX design</p></div></a></li>					 	
+					 </ul>
+
+				</div>
+			</div>
+
+		</section></div></div><footer id="footer" role="contentinfo">
+
+	<div class="row">
+
+		<div class="col-12">
+
+			<div class="left"><a class="transition" href="/">© 2026 Adham Dannaway</a></div>
+			
+			<nav id="nav-footer">
+
+				<ul>
+					<li class="page_item page-item-2"><a href="/about">about</a></li>
+<li class="page_item page-item-1552"><a href="/learn-ui-design">learn</a></li>
+<li class="page_item page-item-7"><a href="/portfolio">portfolio</a></li>
+<li class="page_item page-item-9 current_page_parent"><a href="/blog">blog</a></li>
+<li class="page_item page-item-11"><a href="/contact">contact</a></li>
+				</ul>
+
+			</nav>
+
+		</div>
+
+	</div>
+
+	<div class="gradient-white">
+		<a class="top" href="/portfolio/campaign-monitor-3#top">Back to top</a>
+	</div>
+
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+
+
+
+
+ <div id="jpreOverlay"><div id="jpreSlide"></div><div id="jpreLoader"><div id="jpreBar" style="height: 84%;"></div><div id="jprePercentage">84%</div></div></div></body></html>

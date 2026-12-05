@@ -1,0 +1,632 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="/assets/theme.css"><title>How to build a design system - Design system guide</title><script defer src="/assets/jquery.min.js"></script><script defer src="/assets/interactions.js"></script></head><body class="clearfix">
+
+
+
+
+
+	<header id="header">
+
+		<div class="row">
+
+			<div class="col-12">
+
+				<a id="logo" class="logo" href="/">Adham Dannaway</a>
+				<button class="icon-nav" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav">navigation</button>
+				
+				<nav id="primary-nav">
+
+					<ul id="nav">
+						<li class="page_item page-item-2"><a href="/about">about</a></li>
+<li class="page_item page-item-1552"><a href="/learn-ui-design">learn</a></li>
+<li class="page_item page-item-7"><a href="/portfolio">portfolio</a></li>
+<li class="page_item page-item-9 current_page_parent"><a href="/blog">blog</a></li>
+<li class="page_item page-item-11"><a href="/contact">contact</a></li>
+ 
+
+						<li>
+							<ul class="social">
+								<li class="twitter"><a href="https://www.twitter.com/AdhamDannaway" title="Follow me on Twitter" target="_blank">twitter</a></li>
+								<li class="linkedin"><a href="https://au.linkedin.com/in/adhamdannaway" title="Connect with me on Linkedin" target="_blank">linkedin</a></li>
+								<li class="facebook"><a href="https://www.facebook.com/ilikeadham" title="Like me on Facebook" target="_blank">facebook</a></li>
+								<li class="instagram"><a href="https://www.instagram.com/adham.dannaway" title="Follow me on Instagram" target="_blank">instagram</a></li>
+								</ul>
+						</li>
+
+					</ul>
+
+				</nav>
+
+			</div>
+
+		</div>
+
+	</header>  
+  
+<div id="content-detail" class="content blog clearfix">
+
+		<div class="row">
+
+			<div class="col-8">
+
+			
+				<article>
+
+					<h1>How to build a design system</h1>
+					<p class="excerpt">A step by step guide to build a design system with predefined styles, a component library, and usage guidelines.</p>
+					<div class="author-profile">
+						<div class="avatar"></div>
+						<div class="author-description">
+							<span class="name">Adham Dannaway</span>
+							<span class="date">Last updated 1 January 2026</span>
+						</div>
+					</div>
+
+					<img src="/assets/figma-design-system-680x400.webp" class="preload wp-post-image" alt="Figma design system" decoding="async" fetchpriority="high">
+					
+<p class="wp-block-paragraph">Having endless design possibilities sounds great in theory, but in practice, it can be frustrating and time consuming. When designing an interface, there are so many options to choose from regarding layout, spacing, typography, and colour, it can quickly get overwhelming. That’s why having a system of predefined options and guidelines to help you efficiently make design decisions is crucial. This is known as a design system and in this guide you’ll learn how to build a design system in 3 steps. </p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity">
+
+
+
+<h2 class="wp-block-heading">What is a design system?</h2>
+
+
+
+<p class="wp-block-paragraph">A <a href="https://www.practical-ui.com/design-system/" target="_blank" rel="noreferrer noopener">design system</a> is like a box of LEGO bricks for digital products. Just as LEGO bricks come in different shapes, sizes, and colours that you can snap together to build anything you can imagine, a design system provides a set of pre-made components, like buttons, icons, and form inputs, that you can combine to create consistent and cohesive user interfaces.</p>
+
+
+
+<p class="wp-block-paragraph">Just like with LEGO, where you have instructions to guide you in building a specific model, a design system comes with guidelines that show you how to use the components. This ensures that the website or application you’re building looks and works consistently.</p>
+
+
+
+<p class="wp-block-paragraph">A design system serves as a single source of truth that ensures that all design and development teams are aligned, enabling them to build unified products more efficiently.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity">
+
+
+
+<h2 class="wp-block-heading">Benefits of a design system</h2>
+
+
+
+<p class="wp-block-paragraph">Whether you’re working on a small website or a complex web application, a design system is a must-have for many reasons:</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Consistency:</strong> Ensures a uniform look and feel across all products, enhancing the user experience.</li>
+
+
+
+<li><strong>Efficiency:</strong> Speeds up the design and development process by providing ready-to-use components and design guidelines.</li>
+
+
+
+<li><strong>Scalability:</strong> Makes it easier to scale products by providing a foundation that can grow with the brand or product.</li>
+
+
+
+<li><strong>Collaboration:</strong> Enhances collaboration between design and development teams by providing a common language and set of tools.</li>
+
+
+
+<li><strong>Quality Control:</strong> Helps maintain high-quality standards across all designs, reducing the risk of errors and inconsistencies.</li>
+</ul>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity">
+
+
+
+<h2 class="wp-block-heading">How to create a design system</h2>
+
+
+
+<p class="wp-block-paragraph">Now that we know what a design system is and what the benefits are, let’s build a design system in 3 steps:</p>
+
+
+
+<ol class="wp-block-list">
+<li>Set predefined style options for colour, typography, and spacing.</li>
+
+
+
+<li>Create reusable modules known as a component library.</li>
+
+
+
+<li>Define usage guidelines.</li>
+</ol>
+
+
+
+<h3 class="wp-block-heading">1. Set predefined style options</h3>
+
+
+
+<p class="wp-block-paragraph">Rather than choosing from unlimited options for things like colour, typography, and spacing, create a small set of predefined options to choose from. Limiting your options in this way helps improve consistency and speeds up decision making. These predefined reusable options are often referred to as “tokens”.</p>
+
+
+
+<h4 class="wp-block-heading">Design system colour options</h4>
+
+
+
+<p class="wp-block-paragraph">Create a small set of predefined colour options called a colour palette. The following colour palette is made up of variations of the brand colour. Each colour has a purpose to help you quickly decide how and where to use it.</p>
+
+
+
+<p class="wp-block-paragraph">For example, actions like buttons and text links are often assigned the brand colour from the colour palette. Using a consistent colour for interactive elements helps teach people what’s interactive and what’s not.</p>
+
+
+
+<p class="wp-block-paragraph">Similarly, there’s no need to spend countless hours searching for different shades of grey for form input borders, checkbox borders, and radio button borders. Simply assign a colour variation from the colour palette to use for all interface element borders.</p>
+
+
+
+<p class="wp-block-paragraph">Here’s a simple yet powerful colour palette that works for most websites and apps. It’s made up of 5 variations of the brand colour. Use the main brand colour hue as a base and change the saturation and brightness to create the other variations. You’ll need to use the HSB (Hue, Saturation, Brightness) colour system to do this. </p>
+
+
+
+<figure class="wp-block-image size-full is-style-default"><img decoding="async" width="1360" height="388" src="/assets/design-system-colour-palette.webp" alt="Design system colour palette" class="wp-image-1037"></figure>
+
+
+
+<p class="wp-block-paragraph">Each colour has a purpose to help you quickly decide how and where to use it:</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Brand</strong> – used to indicate interactive elements like text links and buttons.</li>
+
+
+
+<li><strong>Text strong</strong> – used for primary text, like headings, body content, and form labels to ensure they’re prominent and legible.</li>
+
+
+
+<li><strong>Text weak</strong> – used for supporting text to make it less prominent.</li>
+
+
+
+<li><strong>Stroke strong</strong> – used for non-decorative borders on interface elements like form input fields. Also used for icons.</li>
+
+
+
+<li><strong>Stroke weak</strong> – used for decorative borders, like dividing lines, that aren’t critical to identifying interface elements. </li>
+
+
+
+<li><strong>Fill</strong> – used as a secondary background to help differentiate elements, like tags or badges, that sit on the main white background.</li>
+</ul>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" width="1360" height="1390" src="/assets/design-system-colour-palette-example-1.webp" alt="Design system colour palette example" class="wp-image-1051"></figure>
+
+
+
+<p class="wp-block-paragraph">In order to help ensure that people with low vision can clearly see interface details, aim to at least meet Web Content Accessibility Guidelines (WCAG) 2.1 level AA colour contrast requirements. Make sure that colours used for text (“Brand”, “Text strong”, and “Text weak”) have a 4.5:1 contrast ratio. </p>
+
+
+
+<p class="wp-block-paragraph">Colours used for interface elements, like “Stroke strong”, need at least a 3:1 contrast ratio. There are lots of tools to help you measure colour contrast, my favourites are the <a href="https://www.figma.com/community/plugin/748533339900865323/contrast" target="_blank" rel="noreferrer noopener nofollow">Contrast Figma plugin</a> and the <a href="https://webaim.org/resources/contrastchecker/" target="_blank" rel="noreferrer noopener nofollow">Web AIM online contrast check tool</a>.</p>
+
+
+
+<p class="wp-block-paragraph">To learn more about using colour in UI design, check out my <a href="https://www.practical-ui.com/" target="_blank" rel="noreferrer noopener">UI design book</a>. It contains everything I wish I knew when I started out as a designer 2 decades ago.</p>
+
+
+
+<figure class="wp-block-image size-full"><a href="https://www.practical-ui.com" target="_blank" rel="noopener"><img loading="lazy" decoding="async" width="2400" height="1192" src="/assets/ui-design-book-pages-adham-dannaway.jpg" alt="ui design book" class="wp-image-822"></a></figure>
+
+
+
+<h4 class="wp-block-heading">Design system typography options</h4>
+
+
+
+<p class="wp-block-paragraph">Create a small set of predefined typography options for different text types. Define the font sizes, line-heights and weights once and reuse them throughout an interface. This helps speed up decision making and improve consistency across your product.</p>
+
+
+
+<p class="wp-block-paragraph">Using a type scale is a simple and logical way to create a set of balanced font sizes that work well together. To create your set of font sizes, start with a base font size for body text, then keep multiplying it by a certain scale to create larger font sizes. </p>
+
+
+
+<p class="wp-block-paragraph">Here are some popular type scales, ordered from smallest to largest:</p>
+
+
+
+<ul class="wp-block-list">
+<li>1.067 – Minor Second</li>
+
+
+
+<li>1.125 – Major Second</li>
+
+
+
+<li>1.200 – Minor Third</li>
+
+
+
+<li>1.250 – Major Third</li>
+
+
+
+<li>1.333 – Perfect Fourth</li>
+
+
+
+<li>1.414 – Augmented Fourth</li>
+
+
+
+<li>1.500 – Perfect Fifth</li>
+
+
+
+<li>1.618 – Golden Ratio</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">For example, start with a base font size of 16px and use a “1.200 – Minor Third” scale. Multiply 16px by 1.2 to get the next font size of 19.2px. Round it to 20px for simplicity. Then take 20px and multiply it by 1.2 to get the next font size, and so on. The following is an example set of font sizes using a slightly modified Minor Third type scale.</p>
+
+
+
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="1360" height="1128" src="/assets/design-system-typography-type-scale.webp" alt="Design system typography type scale" class="wp-image-1042"></figure>
+
+
+
+<p class="wp-block-paragraph">With most type scales, you’ll notice that the resulting font sizes have messy decimal values. Round font sizes to the nearest whole number for simplicity. It’s not crucial that font sizes are divisible by 4, but try to ensure that their line height is. This will align your text neatly to a 4pt vertical layout grid.</p>
+
+
+
+<p class="wp-block-paragraph">You don’t need to stick strictly to a scale. Once you get more confident with font sizes, you can adjust them to better suit the interface you’re designing.</p>
+
+
+
+<h4 class="wp-block-heading">Design system spacing options</h4>
+
+
+
+<p class="wp-block-paragraph">Deciding on the ideal spacing between interface elements can be a frustrating and time consuming process, as there are so many options to choose from. In my early days as a designer, I remember painstakingly pushing interface elements back and forth, a pixel at a time, until they looked perfect. </p>
+
+
+
+<p class="wp-block-paragraph">Creating a limited set of predefined spacing options (as seen below) can speed up your design process significantly, making you a much more efficient designer. Using consistent spacing options will also result in a neater, simpler interface design that’s faster to build.</p>
+
+
+
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="1360" height="560" src="/assets/design-system-spacing-tokens.webp" alt="Design system spacing tokens" class="wp-image-1043"></figure>
+
+
+
+<p class="wp-block-paragraph">Create simple t-shirt sized spacing options based on increments of 8 points. Why 8? Many popular screen sizes are divisible by 8 and it provides a bit more spacing flexibility than using 10 points.</p>
+
+
+
+<p class="wp-block-paragraph">This is also known as using an 8 point grid, as all interface elements will end up aligning to a series of vertical and horizontal guidelines separated by 8 points. For more detailed interfaces, you could use 4 point increments for a bit more control.</p>
+
+
+
+<p class="wp-block-paragraph">Much like a typography scale, your spacing options should grow by larger amounts as they get bigger. This ensures that spacing is proportional for larger interface elements. </p>
+
+
+
+<h4 class="wp-block-heading">Predefine other style options</h4>
+
+
+
+<p class="wp-block-paragraph">Try to create sets of predefined options for any other styles you use too. You’ll generally need 2 shadow options (raised and overlay) to indicate the depth of interface elements. </p>
+
+
+
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="1360" height="538" src="/assets/design-system-shadows.webp" alt="Design system shadows" class="wp-image-1044"></figure>
+
+
+
+<p class="wp-block-paragraph">Create 3 border radius options (8pt, 16pt, and 32pt) to use on small, medium, and large interface elements respectively.</p>
+
+
+
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="1360" height="538" src="/assets/design-system-border-radius-1.webp" alt="Design system border radius" class="wp-image-1050"></figure>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity">
+
+
+
+<h3 class="wp-block-heading">2. Create reusable modules</h3>
+
+
+
+<p class="wp-block-paragraph">Another key part of building a design system is creating reusable parts or modules. Modular design involves breaking things down into smaller, reusable, and replaceable parts called modules or components. Modular design has been used to create cars, machines, buildings, and computers for many years. It’s a great way to improve productivity, efficiency and consistency. </p>
+
+
+
+<p class="wp-block-paragraph">Always aim to design interfaces in a modular way by doing the following:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Start by creating the smallest components such as <a href="https://www.adhamdannaway.com/blog/ui-design/button-design-tips" target="_blank" rel="noreferrer noopener">buttons</a>, avatars, and form input fields. These will be your building blocks.</li>
+
+
+
+<li>Combine small components to create larger, more complex ones.</li>
+
+
+
+<li>Arrange components in specific layouts to create reusable page templates.</li>
+</ul>
+
+
+
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="1360" height="734" src="/assets/design-system-components-and-templates.webp" alt="Components being combined into templates" class="wp-image-1047"></figure>
+
+
+
+<p class="wp-block-paragraph">The goal is to create a collection of all components, known as a component library or UI kit. This makes it easy to view, manage, and reuse components.</p>
+
+
+
+<p class="wp-block-paragraph">In the following example, an avatar component is used to create larger components. Firstly, the avatar is paired with text, then placed in a card, which is placed in a list of cards on a landing page template.</p>
+
+
+
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="1360" height="1834" src="/assets/design-system-components.webp" alt="Design system components" class="wp-image-1053"></figure>
+
+
+
+<p class="wp-block-paragraph">In the following examples, the same button component is reused inside multiple larger components. In a similar way, each of the larger components can be reused across multiple interfaces or templates.</p>
+
+
+
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="1360" height="1366" src="/assets/design-system-button-component.webp" alt="Button component being used in different larger components" class="wp-image-1054"></figure>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity">
+
+
+
+<h3 class="wp-block-heading">3. Define usage guidelines</h3>
+
+
+
+<p class="wp-block-paragraph">When you build a design system, don’t forget to include instructions on how to use the components and visual styles in the design system. Without clear usage guidelines, there’s little chance that a team of designers and developers will be able to design a consistent product experience. </p>
+
+
+
+<p class="wp-block-paragraph">Keep guidance concise so that it’s easy to consume and remember. Concise guidelines keep things flexible enough to allow for creative freedom while also maintaining an acceptable level of consistency.</p>
+
+
+
+<p class="wp-block-paragraph">Create specific usage guidelines for the following:</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Colours</strong> – define how and where colours should be used e.g. indicate interactive elements using the brand colour.</li>
+
+
+
+<li><strong>Text</strong> – define overarching guidelines for using text e.g. use sentence case, left align text.</li>
+
+
+
+<li><strong>Components</strong> – define best practices for each component including dos and don’ts e.g. for the button component, ensure buttons are left aligned and avoid disabled buttons.</li>
+
+
+
+<li><strong>Templates</strong> – define how components should be used in different templates and any limitations.</li>
+
+
+
+<li><strong>Copywriting</strong> – define guidelines for grammar, punctuation, and writing style e.g. front-load text, be concise, and use plain and simple language.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Include any specific rules, do’s and don’ts, live examples, and code snippets. It’s also helpful to include a change log to record updates as well as a future roadmap.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity">
+
+
+
+<h2 class="wp-block-heading">Design, code, or both?</h2>
+
+
+
+<p class="wp-block-paragraph">A design system can exist in a design tool like Figma, where it helps to speed up a design team’s workflow. It can also exist in code, where it helps to speed up development. Ideally, a design system will help both designers and developers build websites and apps faster.</p>
+
+
+
+<p class="wp-block-paragraph">For example, a common approach to build a design system is to create a <a href="https://www.practical-ui.com/design-system/">Figma design system</a> as a <a href="https://help.figma.com/hc/en-us/articles/360041051154-Guide-to-libraries-in-Figma" target="_blank" rel="noreferrer noopener nofollow">library</a> for designers to work from along with a coded version of the design system built in <a href="https://react.dev/" target="_blank" rel="noreferrer noopener nofollow">React</a> and documented in <a href="https://storybook.js.org/" target="_blank" rel="noreferrer noopener nofollow">Storybook</a>.</p>
+
+
+
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="1360" height="746" src="/assets/design-system-storybook-1.webp" alt="Storybook screenshot" class="wp-image-1060"></figure>
+
+
+
+<p class="wp-block-paragraph">Depending on your skillset and resources, you can start off with design or code and gradually build the design system as you go.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity">
+
+
+
+<h2 class="wp-block-heading">Design systems for existing websites and apps</h2>
+
+
+
+<p class="wp-block-paragraph">What if you have an existing website or app but don’t yet have a design system? The basic process is the same, but you’ll need to do an initial audit to see what you’ve got, what you need, and what you can get rid of. </p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Initial audit</strong> – identify and document all components and styles present in your website or app. Simply taking screenshots is a quick and easy approach.<br></li>
+
+
+
+<li><strong>Group items into categories</strong> – group similar items together into categories including: text styles, colours, icons, buttons, navigation, headers, footers, cards, lists, and forms.<br></li>
+
+
+
+<li><strong>Merge similar items</strong> – try to cut down the number of different components and styles in your system. For example, if you have 2 different button styles that are very similar, consider using 1 of them and removing the other. Map unneeded styles or components to new ones. </li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">It can be a large and difficult process to move an existing website or app to a new design system. I find it best to take an iterative approach, where you do it bit by bit. Start with the most impactful items like colours and typography, then move onto components one at a time. The following example of a <a href="/portfolio/creating-a-lean-design-system" target="_blank" rel="noreferrer noopener">button audit</a> demonstrates how having too many similar options can greatly increase complexity. If you’re currently working on buttons, here are some <a href="https://www.adhamdannaway.com/blog/ui-design/button-design-tips" target="_blank" rel="noreferrer noopener">common button mistakes</a> you should avoid.</p>
+
+
+
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="1360" height="598" src="/assets/design-system-button-audit.webp" alt="Button audit" class="wp-image-1058"></figure>
+
+
+
+<p class="wp-block-paragraph">If you’re updating a page or feature that touches certain components, update those components as part of the feature release. Incorporating the cleanup into your general business will take more time initially, but it will save a lot more time in the long run.</p>
+
+
+
+<p class="wp-block-paragraph">Before you know it, you’ll be well on your way to replacing your old website or app with newly built design system components. During the interim period, both the old and new website or app will exist, before the old one is eventually decommissioned.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity">
+
+
+
+<h2 class="wp-block-heading">Design system team structure</h2>
+
+
+
+<p class="wp-block-paragraph">The many advantages of a design system are only realised if it’s used and contributed to by everyone working on the website or app. If you’re a solo creator, it’s easy to ensure a design system is used and updated regularly. If you’re part of a team in a larger organisation, it can be more complicated. </p>
+
+
+
+<p class="wp-block-paragraph">An approach that generally works well is to have a dedicated centralised design system team. This team serves other product teams by maintaining and managing the design system on a day to day basis. A centralised design system team doesn’t work well unless there’s collaboration with the product teams that are building product features for customers. </p>
+
+
+
+<p class="wp-block-paragraph">Each product team should have at least one design system ambassador that’s responsible for collaborating with the centralised design system team. Their job is to ensure their team is aligned to the design system guidelines and to contribute customer feedback, insights, and even new components to the design system team. This collaborative approach helps to ensure the design system better services both the team’s and customer’s needs.</p>
+
+
+
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="1360" height="900" src="/assets/design-system-team-structure.webp" alt="Design system centralised team structure" class="wp-image-1063"></figure>
+
+
+
+<p class="wp-block-paragraph">If you don’t have the budget for a dedicated centralised team, the ambassadors from each product team could form a team to build and manage the design system on a part time basis. Where there’s a will, there’s a way.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity">
+
+
+
+<h2 class="wp-block-heading">Practical UI Figma Design System</h2>
+
+
+
+<p class="wp-block-paragraph">If you’re strapped for time and need a Figma design system that’s ready to go, you should definitely check out my Practical UI <a href="https://www.practical-ui.com/design-system/" target="_blank" rel="noreferrer noopener">Figma Design System</a>. I’ve been pushing pixels since 2005 and have studied hundreds of design systems over the years, even before they were called design systems.</p>
+
+
+
+<p class="wp-block-paragraph">I wanted to share what I’ve learned by building a lean and powerful design system that’s intuitive, accessible, and beautiful. Creating this design system has been a labour of love and I’ve spent thousands of hours crafting it. I’m confident it will help you design better products faster.</p>
+
+
+
+<figure class="wp-block-image size-full"><a href="https://www.practical-ui.com/design-system/" target="_blank" rel="noreferrer noopener"><img loading="lazy" decoding="async" width="1360" height="972" src="/assets/figma-design-system-practical-ui.webp" alt="Practical UI Figma design system" class="wp-image-1061"></a></figure>
+
+
+
+<p class="wp-block-paragraph">I hope this step by step guide has helped you understand how to build a design system for your website or app. Setting predefined styles, creating a component library, and defining usage guidelines is a necessary way to speed up your design and development process and maintain consistency throughout your product. All the best on your journey to create your design system.</p>
+
+
+
+<p class="wp-block-paragraph">PS If you found this article helpful, share it with others and follow me on <a href="https://www.twitter.com/AdhamDannaway" target="_blank" rel="noreferrer noopener">Twitter</a> and <a href="https://au.linkedin.com/in/adhamdannaway" target="_blank" rel="noreferrer noopener">LinkedIn</a> for daily design tips, tools, resources, and inspiration.</p>
+
+				</article>
+
+				<div class="recent-posts">
+					<h2>Recent articles</h2>
+					<ul class="recent">
+					<li><a href="/blog/ui-design/ui-design-tips-14" title="Look 14 logic-driven UI design tips to improve any interface">14 logic-driven UI design tips to improve any interface</a> </li> <li><a href="/blog/ui-design/ui-design-tips" title="Look 16 little UI design tips that make a big impact">16 little UI design tips that make a big impact</a> </li> <li><a href="/blog/ux-design/ux-design-books" title="Look UX design books you should read in 2026">UX design books you should read in 2026</a> </li> <li><a href="/blog/ui-design/ui-design-books" title="Look UI design books you should read in 2026">UI design books you should read in 2026</a> </li> <li><a href="/blog/design-systems/how-to-build-a-design-system" title="Look How to build a design system">How to build a design system</a> </li> 					</ul>
+				</div>
+
+				</div>
+
+			
+
+		</div>
+		
+</div>
+
+
+<footer id="footer" role="contentinfo">
+
+	<div class="row">
+
+		<div class="col-12">
+
+			<div class="left"><a class="transition" href="/">© 2026 Adham Dannaway</a></div>
+			
+			<nav id="nav-footer">
+
+				<ul>
+					<li class="page_item page-item-2"><a href="/about">about</a></li>
+<li class="page_item page-item-1552"><a href="/learn-ui-design">learn</a></li>
+<li class="page_item page-item-7"><a href="/portfolio">portfolio</a></li>
+<li class="page_item page-item-9 current_page_parent"><a href="/blog">blog</a></li>
+<li class="page_item page-item-11"><a href="/contact">contact</a></li>
+				</ul>
+
+			</nav>
+
+		</div>
+
+	</div>
+
+	<div class="gradient-white">
+		<a class="top" href="/blog/design-systems/how-to-build-a-design-system#top">Back to top</a>
+	</div>
+
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+
+
+
+
+ <div id="jpreOverlay"><div id="jpreSlide"></div><div id="jpreLoader"><div id="jpreBar" style="height: 92%;"></div><div id="jprePercentage">92%</div></div></div></body></html>
