@@ -49,6 +49,7 @@ jQuery(function ($) {
 
   if (!face) return;
 
+  const hero = face.closest('section');
   const designer = document.getElementById('designer-img');
   const coder = document.getElementById('coder-img');
   const designerBg = document.getElementById('designer-bg');
@@ -60,15 +61,16 @@ jQuery(function ($) {
   let frame = 0;
 
   function draw() {
-    let shift = position * 154;
-    designer.style.left = 100 + shift * 0.2 + 'px';
-    coder.style.right = 100 - shift * 0.2 + 'px';
-    designer.style.width = 420 + shift + 'px';
-    coder.style.width = 420 - shift + 'px';
-    designerBg.style.left = 100 + shift * 0.1 + 'px';
-    coderBg.style.right = 100 - shift * 0.1 + 'px';
-    designerBg.style.opacity = designerText.style.opacity = Math.max(0.12, 1 + Math.min(0, position) * 0.9);
-    coderBg.style.opacity = coderText.style.opacity = Math.max(0.12, 1 - Math.max(0, position) * 0.9);
+    const halfPortrait = 420;
+    const paintWidth = halfPortrait * (1 + position);
+    designer.style.width = paintWidth + 'px';
+    coder.style.width = 2 * halfPortrait - paintWidth + 'px';
+    designerBg.style.left = 100 + position * 15 + 'px';
+    coderBg.style.right = 100 - position * 15 + 'px';
+    designerBg.style.opacity = 1 + Math.min(0, position);
+    coderBg.style.opacity = 1 - Math.max(0, position);
+    designerText.style.opacity = Math.max(0.12, Number(designerBg.style.opacity));
+    coderText.style.opacity = Math.max(0.12, Number(coderBg.style.opacity));
   }
 
   function tick() {
@@ -84,13 +86,15 @@ jQuery(function ($) {
     if (!frame) frame = requestAnimationFrame(tick);
   }
 
-  face.addEventListener('pointermove', function (event) {
+  hero.addEventListener('pointermove', function (event) {
     if (!desktop.matches || reducedMotion.matches || event.pointerType !== 'mouse') return;
-    const bounds = face.getBoundingClientRect();
-    moveTo(Math.max(-1, Math.min(1, 1 - 2 * (event.clientX - bounds.left) / bounds.width)));
+    const bounds = hero.getBoundingClientRect();
+    const edge = 16;
+    const progress = (event.clientX - bounds.left - edge) / (bounds.width - 2 * edge);
+    moveTo(Math.max(-1, Math.min(1, 1 - 2 * progress)));
   });
 
-  face.addEventListener('pointerleave', () => moveTo(0));
+  hero.addEventListener('pointerleave', () => moveTo(0));
   desktop.addEventListener('change', () => moveTo(0));
   reducedMotion.addEventListener('change', () => moveTo(0));
 });
