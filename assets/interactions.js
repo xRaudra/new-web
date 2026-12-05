@@ -5,16 +5,6 @@ jQuery(function ($) {
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const face = document.getElementById('face');
 
-  $(document).on('click', '[data-original-contact]', function () {
-    location.href = this.dataset.originalContact;
-  });
-
-  $('.wpcf7-form').on('submit', function (event) {
-    event.preventDefault();
-    const contact = this.querySelector('[data-original-contact]');
-    if (contact) location.href = contact.dataset.originalContact;
-  });
-
   if (!face) return;
 
   const hero = face.closest('section');
